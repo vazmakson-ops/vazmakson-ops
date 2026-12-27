@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://maksongabriel.site"><img src="https://img.shields.io/badge/Portf%C3%B3lio-maksongabriel.site-2E7CF6?style=for-the-badge" alt="Portfólio"/></a>
   <a href="https://www.linkedin.com/in/gabrielcostag7/"><img src="https://img.shields.io/badge/LinkedIn-gabrielcostag7-1C68DA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://wa.me/5561998542192"><img src="https://img.shields.io/badge/WhatsApp-(61)%2099854--2192-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 </p>
 
 ## 01 / Sobre
@@ -26,7 +25,7 @@ Fundador da **Costa Labs Technology**, em Formosa (GO). Construo sistemas, SaaS,
     </td>
     <td width="50%">
       <h3>🌐 Sites e landing pages</h3>
-      <p>Presença profissional rápida e responsiva, com contato direto pelo WhatsApp.</p>
+      <p>Presença profissional rápida e responsiva, com contato direto.</p>
     </td>
   </tr>
   <tr>
@@ -86,6 +85,5 @@ Fundador da **Costa Labs Technology**, em Formosa (GO). Construo sistemas, SaaS,
 
 - 🌐 [maksongabriel.site](https://maksongabriel.site)
 - 💼 [linkedin.com/in/gabrielcostag7](https://www.linkedin.com/in/gabrielcostag7/)
-- 📱 [WhatsApp (61) 99854-2192](https://wa.me/5561998542192)
 
 <p align="center"><sub>Costa Labs Technology · Formosa, Goiás</sub></p>
